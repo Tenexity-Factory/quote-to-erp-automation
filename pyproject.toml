@@ -1,0 +1,16 @@
+[project]
+name = "quote-to-erp-automation"
+version = "0.1.0"
+description = "Quote-to-ERP Automation reference seed — quote builder, tiered/contract pricing, discount-approval gate, ERP order write-back, manager pipeline view."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app", "app.erp"]
